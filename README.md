@@ -12,7 +12,7 @@ Click the Load unpacked option
 Select the extension folder
 <img width="735" height="315" alt="Screenshot 2026-12-04 034922" src="https://github.com/user-attachments/assets/45d6d935-e33c-4fac-8c8a-90ab1a11cdc5" />
 
-unable the extension.
+enable the extension.
 
 **NOTE:**
 --->  Reload the YouTube music or Spotify website before starting the extension.
