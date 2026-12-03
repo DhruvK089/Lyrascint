@@ -2,6 +2,9 @@
 # Lyrascint
 A chrome extension that allows you to view your lyrics in a new and better way.
 
+
+**INSTALLATION:**
+
 Open the extensions option in the chrome.
 Then click the Developer option.
 <img width="1917" height="966" alt="Screenshot 2026-12-04 034837" src="https://github.com/user-attachments/assets/7d8076de-7980-4d73-bc8d-61b8b13768f5" />
