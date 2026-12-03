@@ -3,7 +3,7 @@
 A chrome extension that allows you to view your lyrics in a new and better way.
 
 
-##INSTALLATION:
+<h2>INSTALLATION:</h2>
 
 Open the extensions option in the chrome.
 Then click the Developer option.
